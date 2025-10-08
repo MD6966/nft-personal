@@ -1,0 +1,15 @@
+{
+    "version": 2,
+    "builds": [
+      {
+     "src": "./old.js",
+     "use": "@vercel/node"
+      }
+    ],
+    "routes": [
+      {
+     "src": "/(.*)",
+     "dest": "/old.js"
+      }
+    ]
+     }
